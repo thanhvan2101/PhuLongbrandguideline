@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Phu Long Corporation – Brand Guidelines</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Giới thiệu tổng quan Brand Guidelines của Phu Long – nền tảng thương hiệu, hệ thống nhận diện và ứng dụng truyền thông đồng bộ."
+  />
+  <style>
+    :root {
+      --green: #005d4b;
+      --gold: #c9a15a;
+      --dark: #111111;
+      --light: #f7f7f7;
+      --text: #333333;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      color: var(--text);
+      background: #ffffff;
+      line-height: 1.6;
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+    img {
+      max-width: 100%;
+      display: block;
+    }
+    header {
+      background: radial-gradient(circle at top left, #0a7b60, var(--green));
+      color: #ffffff;
+      padding: 24px 20px 80px;
+    }
+    .nav {
+      max-width: 1120px;
+      margin: 0 auto 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 2px solid #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      opacity: 0.9;
+    }
+    .nav-links a {
+      border-bottom: 1px solid transparent;
+      padding-bottom: 4px;
+    }
+    .nav-links a:hover {
+      border-color: rgba(255, 255, 255, 0.7);
+    }
+    .hero {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.2fr);
+      gap: 32px;
+      align-items: center;
+    }
+    .hero-kicker {
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-size: 12px;
+      opacity: 0.85;
+      margin-bottom: 10px;
+    }
+    .hero-title {
+      font-size: clamp(32px, 4vw, 42px);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    .hero-highlight {
+      color: #ffe7b0;
+    }
+    .hero-desc {
+      font-size: 15px;
+      max-width: 520px;
+      opacity: 0.96;
+      margin-bottom: 24px;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 13px;
+      opacity: 0.9;
+    }
+    .meta-item span {
+      display: block;
+    }
+    .meta-label {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 11px;
+      opacity: 0.7;
+    }
+    .meta-value {
+      font-weight: 500;
+    }
+    .hero-cta {
+      margin-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-primary {
+      background: #ffffff;
+      color: var(--green);
+      font-weight: 600;
+    }
+    .btn-primary:hover {
+      background: #f6f6f6;
+      transform: translateY(-1px);
+    }
+    .btn-outline {
+      border-color: rgba(255, 255, 255, 0.65);
+      color: #ffffff;
+      background: transparent;
+    }
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.12);
+      transform: translateY(-1px);
+    }
+    .hero-card {
+      background: rgba(0, 0, 0, 0.16);
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 18px 18px 16px;
+      backdrop-filter: blur(14px);
+    }
+    .hero-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      color: #fdfdfd;
+      font-size: 13px;
+    }
+    .tag {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.24);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 8px;
+      font-size: 11px;
+      color: #f5f5f5;
+    }
+    .hero-cell {
+      padding: 10px 10px 9px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: linear-gradient(
+        145deg,
+        rgba(12, 93, 77, 0.9),
+        rgba(10, 63, 51, 0.9)
+      );
+    }
+    .hero-cell-label {
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      opacity: 0.7;
+      margin-bottom: 4px;
+      font-size: 10px;
+    }
+    .hero-cell-value {
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .pill {
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 10px;
+      opacity: 0.9;
+    }
+    main {
+      background: #ffffff;
+    }
+    section {
+      padding: 60px 20px;
+    }
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .section-eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-size: 12px;
+      color: var(--green);
+      margin-bottom: 8px;
+    }
+    .section-title {
+      font-size: 24px;
+      font-weight: 650;
+      margin-bottom: 16px;
+      color: var(--dark);
+    }
+    .section-desc {
+      font-size: 14px;
+      max-width: 640px;
+      color: #555555;
+      margin-bottom: 28px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .card {
+      border-radius: 14px;
+      border: 1px solid #e5e5e5;
+      padding: 18px 16px 16px;
+      background: #ffffff;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.02);
+    }
+    .card-label {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 11px;
+      color: var(--green);
+      margin-bottom: 6px;
+    }
+    .card-title {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #222222;
+    }
+    .card-text {
+      font-size: 13px;
+      color: #555555;
+    }
+    .list {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      font-size: 13px;
+      color: #555555;
+    }
+    .list li {
+      margin-bottom: 4px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 24px;
+      align-items: flex-start;
+    }
+    .highlight-box {
+      border-radius: 16px;
+      border: 1px solid #e6e6e6;
+      padding: 18px 18px 16px;
+      background: linear-gradient(
+        135deg,
+        #fdfaf4,
+        #f7f7f7
+      );
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .badge {
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #e0d4b7;
+      background: rgba(255, 255, 255, 0.85);
+      font-size: 11px;
+      color: #866d35;
+    }
+    .label-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+      color: #666666;
+      margin-top: 6px;
+    }
+    .label-row span {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+    .pill-small-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .pill-small {
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid #ddd0b1;
+      font-size: 11px;
+      color: #775c24;
+      background: rgba(255, 255, 255, 0.9);
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 8px;
+    }
+    .step {
+      font-size: 12px;
+      color: #555555;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px dashed #e2e2e2;
+      background: #ffffff;
+    }
+    .step strong {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--green);
+      display: block;
+      margin-bottom: 4px;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 10px;
+    }
+    .feature-pill {
+      padding: 7px 8px;
+      border-radius: 10px;
+      background: #f7f7f7;
+      border: 1px solid #e6e6e6;
+      font-size: 12px;
+      color: #555555;
+    }
+    .feature-pill span {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #888888;
+      margin-bottom: 2px;
+    }
+    .cta-section {
+      background: radial-gradient(circle at top left, #0d7c61, var(--green));
+      color: #ffffff;
+      text-align: center;
+    }
+    .cta-inner {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .cta-inner p {
+      font-size: 14px;
+      opacity: 0.96;
+      margin-bottom: 20px;
+    }
+    .cta-note {
+      font-size: 12px;
+      opacity: 0.8;
+      margin-top: 10px;
+    }
+    footer {
+      padding: 18px 20px;
+      background: #0a1311;
+      color: #b9c4c2;
+      font-size: 12px;
+    }
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      align-items: center;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .footer-links a {
+      opacity: 0.8;
+    }
+    .footer-links a:hover {
+      opacity: 1;
+    }
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-card {
+        order: -1;
+      }
+      .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .grid-2 {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 640px) {
+      header {
+        padding-bottom: 60px;
+      }
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .nav-links {
+        flex-wrap: wrap;
+        font-size: 12px;
+      }
+      section {
+        padding: 40px 18px;
+      }
+      .grid-3 {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .steps,
+      .features-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <div class="nav">
+      <div class="brand">
+        <div class="brand-mark">PL</div>
+        <div>Phu Long Corporation</div>
+      </div>
+      <nav class="nav-links">
+        <a href="#overview">Tổng quan</a>
+        <a href="#brand-foundation">Nền tảng</a>
+        <a href="#identity">Nhận diện</a>
+        <a href="#applications">Ứng dụng</a>
+      </nav>
+    </div>
+
+    <div class="hero">
+      <div>
+        <div class="hero-kicker">Corporate brand book</div>
+        <h1 class="hero-title">
+          Hệ thống Brand Guidelines
+          <span class="hero-highlight">Phu Long Corporation</span>
+        </h1>
+        <p class="hero-desc">
+          Bộ Brand Guidelines giúp thống nhất hình ảnh Phu Long trên toàn bộ
+          hành trình khách hàng – từ nhận diện cốt lõi, hệ thống logo, màu sắc,
+          kiểu chữ đến các điểm chạm digital, ấn phẩm và đối tác.
+        </p>
+        <div class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-label">Business Unit</span>
+            <span class="meta-value">Phu Long Corporation</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Deliverable</span>
+            <span class="meta-value">Corporate Brand Guidelines</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Objective</span>
+            <span class="meta-value">Chuẩn hóa & đồng bộ hóa thương hiệu</span>
+          </div>
+        </div>
+        <div class="hero-cta">
+          <a href="#overview" class="btn btn-primary">
+            Xem tổng quan brand book →
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            Đăng ký nhận file chi tiết
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-header">
+          <span>Brand system at a glance</span>
+          <span class="tag">IPO ready</span>
+        </div>
+        <div class="hero-grid">
+          <div class="hero-cell">
+            <div class="hero-cell-label">Brand foundation</div>
+            <div class="hero-cell-value">
+              Vision, core values, slogan, communication platform
+            </div>
+            <div class="pill-row">
+              <span class="pill">Tầm nhìn dài hạn</span>
+              <span class="pill">Giá trị sinh sôi</span>
+              <span class="pill">Con người & cộng đồng</span>
+            </div>
+          </div>
+          <div class="hero-cell">
+            <div class="hero-cell-label">Identity system</div>
+            <div class="hero-cell-value">
+              Logo, color, typeface, co-branding, clear rules
+            </div>
+            <div class="pill-row">
+              <span class="pill">Logo structure</span>
+              <span class="pill">Color palette</span>
+              <span class="pill">Do &amp; Don’ts</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-grid" style="margin-top: 8px">
+          <div class="hero-cell">
+            <div class="hero-cell-label">Digital & print</div>
+            <div class="hero-cell-value">
+              Landing page, social, brochure, OOH, wayfinding
+            </div>
+            <div class="pill-row">
+              <span class="pill">Digital banners</span>
+              <span class="pill">Sales materials</span>
+              <span class="pill">Signage</span>
+            </div>
+          </div>
+          <div class="hero-cell">
+            <div class="hero-cell-label">Internal & partners</div>
+            <div class="hero-cell-value">
+              Sales templates, co-branding with brokers & entities
+            </div>
+            <div class="pill-row">
+              <span class="pill">Co-branding lockup</span>
+              <span class="pill">Đại lý & dự án</span>
+              <span class="pill">Ứng dụng nội bộ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="overview">
+      <div class="container">
+        <p class="section-eyebrow">Overview</p>
+        <h2 class="section-title">
+          Nền tảng cho một thương hiệu thống nhất & chuyên nghiệp
+        </h2>
+        <p class="section-desc">
+          Bộ Brand Guidelines của Phu Long được xây dựng để chuẩn bị cho hành
+          trình IPO và tăng cường hiện diện thương hiệu trên thị trường, đảm
+          bảo mọi điểm chạm – từ dự án, kênh digital đến đối tác – đều thể hiện
+          cùng một chuẩn mực nhận diện.
+        </p>
+
+        <div class="grid-3">
+          <div class="card">
+            <p class="card-label">Mục tiêu</p>
+            <h3 class="card-title">Thống nhất & chuẩn hóa</h3>
+            <p class="card-text">
+              Xây dựng một hệ thống guideline đầy đủ, dễ áp dụng, giúp mọi bộ
+              phận và đối tác triển khai nhận diện thương hiệu theo cùng một
+              tiêu chuẩn, hạn chế sai lệch trong ứng dụng thực tế.
+            </p>
+          </div>
+          <div class="card">
+            <p class="card-label">Phạm vi</p>
+            <h3 class="card-title">Từ nền tảng đến ứng dụng</h3>
+            <p class="card-text">
+              Bao phủ từ nền tảng thương hiệu (vision, core values, slogan) đến
+              hệ thống nhận diện và toàn bộ ứng dụng: digital, ấn phẩm, outdoor,
+              nội bộ và co-branding với dự án/đại lý.
+            </p>
+          </div>
+          <div class="card">
+            <p class="card-label">Kết quả</p>
+            <h3 class="card-title">Sẵn sàng cho tăng trưởng</h3>
+            <p class="card-text">
+              Tạo nền tảng nhận diện rõ ràng, hiện đại, giúp Phu Long dễ dàng
+              mở rộng hoạt động truyền thông, tăng độ nhận biết và củng cố niềm
+              tin nơi nhà đầu tư, khách hàng và đối tác.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="brand-foundation" style="background: var(--light)">
+      <div class="container">
+        <p class="section-eyebrow">Brand foundation</p>
+        <h2 class="section-title">Nền tảng thương hiệu Phu Long</h2>
+        <p class="section-desc">
+          Phần nền tảng tập trung làm rõ tầm nhìn, giá trị cốt lõi, slogan và
+          định hướng truyền thông – là kim chỉ nam cho mọi hoạt động xây dựng
+          thương hiệu và phát triển dự án của Phu Long.
+        </p>
+
+        <div class="grid-2" style="margin-top: 10px">
+          <div class="highlight-box">
+            <div class="badge-row">
+              <span class="badge">Vision</span>
+              <span class="badge">Core values</span>
+              <span class="badge">Brand slogan</span>
+            </div>
+            <h3 class="card-title" style="margin-bottom: 8px">
+              Định hướng dài hạn & giá trị sinh sôi
+            </h3>
+            <p class="card-text">
+              Nền tảng thương hiệu làm rõ cách Phu Long kiến tạo giá trị bền
+              vững – không chỉ về sản phẩm bất động sản, mà còn về cộng đồng,
+              con người và tiềm lực phát triển dự án trong dài hạn.
+            </p>
+            <ul class="list">
+              <li>
+                Tầm nhìn & định hướng phát triển gắn với chiến lược IPO và mở
+                rộng hệ sinh thái.
+              </li>
+              <li>
+                Giá trị cốt lõi xoay quanh giá trị sinh sôi, bền vững, tiềm lực,
+                con người và cộng đồng.
+              </li>
+              <li>
+                Slogan thương hiệu và nền tảng truyền thông giúp kể một câu
+                chuyện nhất quán trên mọi kênh.
+              </li>
+            </ul>
+            <div class="label-row">
+              <span><span class="dot"></span> Phù hợp: Ban lãnh đạo</span>
+              <span><span class="dot"></span> Marketing & Brand</span>
+              <span><span class="dot"></span> Agency & đối tác</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="card" style="margin-bottom: 14px">
+              <p class="card-label">Communication platform</p>
+              <h3 class="card-title">Trục thông điệp nhất quán</h3>
+              <p class="card-text">
+                Bộ guideline định nghĩa trục thông điệp chủ đạo, giúp mọi chiến
+                dịch, ấn phẩm và nội dung truyền thông đều xoay quanh cùng một
+                “vùng ý nghĩa”, tránh rời rạc hoặc mâu thuẫn về định vị thương
+                hiệu.
+              </p>
+            </div>
+            <div class="card">
+              <p class="card-label">Use cases</p>
+              <h3 class="card-title">Ứng dụng thực tế</h3>
+              <ul class="list">
+                <li>Định hướng nội dung cho kế hoạch truyền thông năm.</li>
+                <li>
+                  Làm input cho agency khi xây dựng campaign, TVC, key visual.
+                </li>
+                <li>
+                  Thống nhất cách giới thiệu Phu Long trong tài liệu bán hàng,
+                  roadshow, investor deck.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="identity">
+      <div class="container">
+        <p class="section-eyebrow">Brand identity</p>
+        <h2 class="section-title">
+          Hệ thống nhận diện: logo, màu sắc, kiểu chữ & co-branding
+        </h2>
+        <p class="section-desc">
+          Phần nhận diện định nghĩa cấu trúc logo, ý nghĩa biểu tượng, bảng
+          màu, kiểu chữ, quy chuẩn khoảng an toàn, tỉ lệ, phiên bản màu đơn sắc
+          và cách kết hợp với logo dự án/đối tác.
+        </p>
+
+        <div class="grid-2" style="margin-top: 10px">
+          <div>
+            <div class="card" style="margin-bottom: 14px">
+              <p class="card-label">Logo system</p>
+              <h3 class="card-title">Cấu trúc & ý nghĩa logo</h3>
+              <p class="card-text">
+                Brand book mô tả rõ cấu trúc logo, từ biểu tượng chính, hình
+                khối bao quanh đến chữ viết tắt và tên thương hiệu đầy đủ –
+                đảm bảo việc ứng dụng logo luôn giữ được tinh thần ban đầu của
+                thương hiệu.
+              </p>
+            </div>
+            <div class="card">
+              <p class="card-label">Usage rules</p>
+              <h3 class="card-title">Do &amp; Don’ts, clear zone, tỉ lệ</h3>
+              <p class="card-text">
+                Các quy chuẩn giúp logo luôn xuất hiện rõ ràng, dễ đọc và nổi
+                bật trên mọi chất liệu – từ digital đến outdoor, hạn chế tối đa
+                các lỗi thường gặp trong triển khai thực tế.
+              </p>
+            </div>
+          </div>
+
+          <div class="highlight-box">
+            <div class="badge-row">
+              <span class="badge">Color palette</span>
+              <span class="badge">Typeface</span>
+              <span class="badge">Co‑branding</span>
+            </div>
+            <h3 class="card-title" style="margin-bottom: 8px">
+              Hệ thống nhận diện mở rộng
+            </h3>
+            <p class="card-text">
+              Bên cạnh logo, bảng màu và kiểu chữ chủ đạo được quy định rõ giúp
+              mọi ấn phẩm của Phu Long nhận diện được ngay từ cái nhìn đầu
+              tiên, đồng thời vẫn linh hoạt khi kết hợp cùng các dự án và đối
+              tác.
+            </p>
+            <div class="pill-small-row">
+              <span class="pill-small">Bảng màu chủ đạo & bổ trợ</span>
+              <span class="pill-small">Kiểu chữ & hierarchy</span>
+              <span class="pill-small">Lockup với dự án</span>
+              <span class="pill-small">Co‑branding với đối tác</span>
+            </div>
+            <div class="steps">
+              <div class="step">
+                <strong>Step 01</strong>
+                Áp dụng logo & màu sắc chuẩn cho toàn bộ tài sản thương hiệu
+                mới.
+              </div>
+              <div class="step">
+                <strong>Step 02</strong>
+                Kiểm tra khoảng an toàn, kích thước tối thiểu trước khi xuất
+                file cho production.
+              </div>
+              <div class="step">
+                <strong>Step 03</strong>
+                Thống nhất lockup logo khi xuất hiện cùng dự án hoặc thương
+                hiệu đối tác.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="applications" style="background: var(--light)">
+      <div class="container">
+        <p class="section-eyebrow">Applications</p>
+        <h2 class="section-title">
+          Ứng dụng đa kênh: Digital, ấn phẩm, outdoor & nội bộ
+        </h2>
+        <p class="section-desc">
+          Brand book đi sâu vào cách triển khai nhận diện Phu Long trên các nền
+          tảng digital, ấn phẩm in ấn, môi trường ngoài trời và kênh nội bộ –
+          đảm bảo trải nghiệm thương hiệu nhất quán từ online đến offline.
+        </p>
+
+        <div class="features-grid">
+          <div class="feature-pill">
+            <span>Digital</span>
+            Landing page dự án, website, social media (Instagram, Facebook),
+            video & hình ảnh theo guideline thương hiệu.
+          </div>
+          <div class="feature-pill">
+            <span>Print</span>
+            Brochure, leaflet, báo/tạp chí, tài liệu gửi cư dân, sales kit và
+            các ấn phẩm in ấn khác.
+          </div>
+          <div class="feature-pill">
+            <span>Outdoor</span>
+            Facade, hoarding, OOH branding, bảng chỉ dẫn & wayfinding trong khu
+            đô thị, buggy branding.
+          </div>
+          <div class="feature-pill">
+            <span>Sales & brokers</span>
+            Template bán hàng, emailer, EDM, tài liệu giới thiệu dành cho đại
+            lý và đối tác phân phối.
+          </div>
+          <div class="feature-pill">
+            <span>Internal</span>
+            Văn phòng phẩm, email signature, PowerPoint template, background họp
+            online, chứng nhận & giải thưởng.
+          </div>
+          <div class="feature-pill">
+            <span>Merchandise</span>
+            Các vật phẩm thương hiệu như túi, áo, bình nước, lanyard, quà tặng
+            được thiết kế thống nhất.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="cta-section">
+      <div class="container">
+        <div class="cta-inner">
+          <p class="section-eyebrow" style="color: #ffe7b0">
+            Next step
+          </p>
+          <h2 class="section-title" style="color: #ffffff; margin-bottom: 14px">
+            Sẵn sàng kích hoạt hệ thống Brand Guidelines của Phu Long
+          </h2>
+          <p>
+            Để nhận bản Brand Guidelines đầy đủ hoặc trao đổi về cách triển
+            khai đồng bộ trên các kênh truyền thông, vui lòng liên hệ đội ngũ
+            Brand/Marketing của Phu Long.
+          </p>
+          <div class="hero-cta" style="justify-content: center; margin-top: 18px">
+            <a href="mailto:brand@phulong.vn" class="btn btn-primary">
+              Liên hệ bộ phận Brand
+            </a>
+            <a href="#top" class="btn btn-outline">
+              Quay lại đầu trang
+            </a>
+          </div>
+          <p class="cta-note">
+            *Nội dung trên trang này là tóm tắt định hướng. Mọi triển khai chi
+            tiết vui lòng tham chiếu Brand Guidelines chính thức của Phu Long.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>© Phu Long Corporation – Corporate Brand Guidelines</div>
+      <div class="footer-links">
+        <a href="#overview">Tổng quan</a>
+        <a href="#brand-foundation">Nền tảng</a>
+        <a href="#identity">Nhận diện</a>
+        <a href="#applications">Ứng dụng</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
